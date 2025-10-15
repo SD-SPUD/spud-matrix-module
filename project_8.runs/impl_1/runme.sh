@@ -43,6 +43,6 @@ EAStep()
 
 # pre-commands:
 /bin/touch .write_bitstream.begin.rst
-EAStep vivado -log matrix_test.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source matrix_test.tcl -notrace
+EAStep vivado -log hub75_64x64_flash_red_blue.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source hub75_64x64_flash_red_blue.tcl -notrace
 
 

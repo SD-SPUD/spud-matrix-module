@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7s50csga324-1" LaunchTime="1744769732" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/matrix_test.dcp">
-  <File Type="PA-TCL" Name="matrix_test.tcl"/>
-  <File Type="REPORTS-TCL" Name="matrix_test_reports.tcl"/>
-  <File Type="RDS-RDS" Name="matrix_test.vds"/>
-  <File Type="RDS-PROPCONSTRS" Name="matrix_test_drc_synth.rpt"/>
-  <File Type="RDS-UTIL" Name="matrix_test_utilization_synth.rpt"/>
-  <File Type="RDS-UTIL-PB" Name="matrix_test_utilization_synth.pb"/>
-  <File Type="RDS-DCP" Name="matrix_test.dcp"/>
-  <File Type="VDS-TIMINGSUMMARY" Name="matrix_test_timing_summary_synth.rpt"/>
-  <File Type="VDS-TIMING-PB" Name="matrix_test_timing_summary_synth.pb"/>
+<GenRun Id="synth_1" LaunchPart="xc7s50csga324-1" LaunchTime="1760412272" LaunchIncrCheckpoint="$PSRCDIR/utils_1/imports/synth_1/matrix_test.dcp">
+  <File Type="PA-TCL" Name="hub75_64x64_flash_red_blue.tcl"/>
+  <File Type="REPORTS-TCL" Name="hub75_64x64_flash_red_blue_reports.tcl"/>
+  <File Type="RDS-RDS" Name="hub75_64x64_flash_red_blue.vds"/>
+  <File Type="RDS-PROPCONSTRS" Name="hub75_64x64_flash_red_blue_drc_synth.rpt"/>
+  <File Type="RDS-UTIL" Name="hub75_64x64_flash_red_blue_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="hub75_64x64_flash_red_blue_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="hub75_64x64_flash_red_blue.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="hub75_64x64_flash_red_blue_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="hub75_64x64_flash_red_blue_timing_summary_synth.pb"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
     <Filter Type="Srcs"/>
     <File Path="$PSRCDIR/sources_1/new/matrix_test.v">
@@ -20,7 +20,7 @@
     </File>
     <Config>
       <Option Name="DesignMode" Val="RTL"/>
-      <Option Name="TopModule" Val="matrix_test"/>
+      <Option Name="TopModule" Val="hub75_64x64_flash_red_blue"/>
       <Option Name="TopAutoSet" Val="TRUE"/>
     </Config>
   </FileSet>
@@ -51,9 +51,7 @@
     </Config>
   </FileSet>
   <Strategy Version="1" Minor="2">
-    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2024">
-      <Desc>Vivado Synthesis Defaults</Desc>
-    </StratHandle>
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2024"/>
     <Step Id="synth_design"/>
   </Strategy>
 </GenRun>
